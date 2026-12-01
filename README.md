@@ -168,7 +168,7 @@ The cleaned dataset was imported into PostgreSQL for business-level insights.
 
 ## Author
 
-**Created by:** Rudra  
+**Created by:** Tahmis
 **Tools Used:** Python | PostgreSQL | Power BI
 
 ---
